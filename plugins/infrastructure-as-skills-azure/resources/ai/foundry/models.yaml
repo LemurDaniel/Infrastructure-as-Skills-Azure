@@ -8,9 +8,38 @@
 # is the date the version stops answering. `deployment_types` maps each type to the
 # regions that offer it - a model missing from the derived type is not deployed there.
 
-retrieved: '2026-10-28'
+retrieved: '2026-12-01'
 regions: [francecentral, germanywestcentral, italynorth, northeurope, polandcentral, spaincentral, swedencentral, westeurope]
 models:
+- name: gpt-6.2-astra
+  version: '2026-11-17'
+  format: OpenAI
+  kind: chat
+  lifecycle: GenerallyAvailable
+  released: '2026-11-17'
+  retires: '2027-11-17'
+  deployment_types:
+    DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+    GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+- name: gpt-6.2-sol
+  version: '2026-11-17'
+  format: OpenAI
+  kind: chat
+  lifecycle: GenerallyAvailable
+  released: '2026-11-17'
+  retires: '2027-11-17'
+  deployment_types:
+    DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+    GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+- name: Kimi-K3.1-Pro
+  version: '2026-11-04'
+  format: MoonshotAI
+  kind: chat
+  lifecycle: GenerallyAvailable
+  released: '2026-11-04'
+  retires: '2027-11-04'
+  deployment_types:
+    GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: gpt-6.1-terra
   version: '2026-10-26'
   format: OpenAI
@@ -21,6 +50,15 @@ models:
   deployment_types:
     DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+- name: claude-fable-5-2-fast
+  version: '1'
+  format: Anthropic
+  kind: chat
+  lifecycle: GenerallyAvailable
+  released: '2026-10-12'
+  retires: '2027-01-15'
+  deployment_types:
+    GlobalStandard: [swedencentral]
 - name: grok-4.7
   version: '1'
   format: xAI
@@ -49,6 +87,15 @@ models:
   deployment_types:
     DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+- name: claude-fable-5-2
+  version: '1'
+  format: Anthropic
+  kind: chat
+  lifecycle: GenerallyAvailable
+  released: '2026-09-28'
+  retires: '2027-12-07'
+  deployment_types:
+    GlobalStandard: [swedencentral]
 - name: claude-haiku-5-5
   version: '2'
   format: Anthropic
@@ -309,7 +356,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2025-12-08'
-  retires: '2099-12-31'
+  retires: '2027-11-02'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: DeepSeek-V3.2-Speciale
@@ -318,7 +365,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2025-12-08'
-  retires: '2099-12-31'
+  retires: '2027-11-02'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: gpt-5.1-codex-max
@@ -346,7 +393,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2025-11-13'
-  retires: '2027-05-15'
+  retires: '2027-07-13'
   deployment_types:
     Standard: [swedencentral]
     DataZoneStandard: [francecentral, swedencentral]
@@ -375,7 +422,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2025-11-01'
-  retires: '2026-11-24'
+  retires: '2027-02-22'
   deployment_types:
     GlobalStandard: [swedencentral]
 - name: claude-haiku-4-5
@@ -384,7 +431,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2025-10-31'
-  retires: '2026-11-15'
+  retires: '2027-02-22'
   deployment_types:
     GlobalStandard: [swedencentral]
 - name: gpt-5-pro
@@ -430,7 +477,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2025-08-07'
-  retires: '2027-02-09'
+  retires: '2027-07-13'
   deployment_types:
     DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
@@ -450,7 +497,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2025-08-05'
-  retires: '2099-12-31'
+  retires: '2027-09-15'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: grok-4-1-fast-non-reasoning
@@ -477,7 +524,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-02-15'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Llama-3.3-70B-Instruct
@@ -486,7 +533,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2099-06-03'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Llama-4-Maverick-17B-128E-Instruct-FP8
@@ -495,7 +542,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2099-06-03'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Llama-4-Scout-17B-16E-Instruct
@@ -504,7 +551,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2099-06-03'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Ministral-3B
@@ -522,7 +569,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2099-06-03'
   deployment_types:
     DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
@@ -532,7 +579,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2099-06-03'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Phi-4
@@ -541,7 +588,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-01-17'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Phi-4-mini-instruct
@@ -550,7 +597,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-01-17'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Phi-4-mini-reasoning
@@ -559,7 +606,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-01-17'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Phi-4-multimodal-instruct
@@ -568,7 +615,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-01-17'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Phi-4-reasoning
@@ -577,7 +624,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-01-17'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: cohere-command-a
@@ -586,7 +633,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-02-16'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: gpt-oss-20b
@@ -595,7 +642,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2099-06-03'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: mistral-medium-2505
@@ -613,7 +660,7 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2026-12-09'
+  retires: '2027-02-15'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: qwen3-32b
@@ -622,7 +669,26 @@ models:
   kind: chat
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2099-06-03'
+  deployment_types:
+    GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+- name: mistral-large-4-latest
+  version: '1'
+  format: Mistral AI
+  kind: chat
+  lifecycle: Preview
+  released: '2026-10-19'
+  retires: '2027-10-27'
+  deployment_types:
+    DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+    GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
+- name: DeepSeek-V4.1-Flash-1017
+  version: '2026-10-17'
+  format: DeepSeek
+  kind: chat
+  lifecycle: Preview
+  released: '2026-10-17'
+  retires: '2027-03-06'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: gpt-chat-latest
@@ -658,7 +724,7 @@ models:
   kind: chat
   lifecycle: Preview
   released: '2026-08-25'
-  retires: '2027-12-05'
+  retires: '2027-12-07'
   deployment_types:
     GlobalStandard: [swedencentral]
 - name: grok-4.6
@@ -698,15 +764,6 @@ models:
   deployment_types:
     DataZoneStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
-- name: Cohere-command-a-plus-05-2026
-  version: '1'
-  format: Cohere
-  kind: chat
-  lifecycle: Preview
-  released: '2026-06-15'
-  retires: '2026-10-13'
-  deployment_types:
-    GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Kimi-K2.7-Code
   version: '2026-06-12'
   format: MoonshotAI
@@ -722,7 +779,7 @@ models:
   kind: chat
   lifecycle: Preview
   released: '2026-06-05'
-  retires: '2027-12-05'
+  retires: '2027-12-07'
   deployment_types:
     GlobalStandard: [swedencentral]
 - name: MAI-Thinking-1
@@ -731,7 +788,7 @@ models:
   kind: chat
   lifecycle: Preview
   released: '2026-06-01'
-  retires: '2026-11-04'
+  retires: '2027-03-02'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: grok-4.3
@@ -785,7 +842,7 @@ models:
   kind: embedding
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-02-15'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: Cohere-embed-v3-multilingual
@@ -794,7 +851,7 @@ models:
   kind: embedding
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-02-15'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: embed-v-4-0
@@ -803,7 +860,7 @@ models:
   kind: embedding
   lifecycle: GenerallyAvailable
   released: '2024-10-01'
-  retires: '2099-12-31'
+  retires: '2027-06-01'
   deployment_types:
     GlobalStandard: [francecentral, germanywestcentral, italynorth, polandcentral, spaincentral, swedencentral, westeurope]
 - name: text-embedding-3-large
